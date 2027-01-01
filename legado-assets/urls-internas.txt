@@ -1,0 +1,15 @@
+contato.html:images/favico.ico
+contato.html:images/logo.png
+corpo-clinico.html:images/dra_lilian.png
+corpo-clinico.html:images/dr_mohamed.png
+corpo-clinico.html:images/favico.ico
+corpo-clinico.html:images/logo.png
+servicos.html:images/cirurgia-600PX-219x300.jpg
+servicos.html:images/favico.ico
+servicos.html:images/ginecologia-600px-253x300.jpg
+servicos.html:images/logo.png
+servicos.html:images/obstetricia-600px-230x300.jpg
+servicos.html:images/pos-menopausa-600PX-209x300.jpg
+sobre.html:images/favico.ico
+sobre.html:images/logo.png
+style-legado.css:images/banner.jpg

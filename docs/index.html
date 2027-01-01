@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Novo Ecossistema Digital — Clínica Feminae</title>
+  <meta name="description" content="Prévia interativa da proposta de novo site por jornada e agente de WhatsApp com supervisão humana para a Clínica Feminae (Jundiaí, SP)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Clínica Feminae" />
+  <meta property="og:title" content="Novo Ecossistema Digital — Clínica Feminae" />
+  <meta property="og:description" content="Prévia interativa da proposta de novo site por jornada e agente de WhatsApp com supervisão humana para a Clínica Feminae (Jundiaí, SP)." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Novo Ecossistema Digital — Clínica Feminae" />
+  <meta name="twitter:description" content="Prévia interativa da proposta de novo site por jornada e agente de WhatsApp com supervisão humana para a Clínica Feminae (Jundiaí, SP)." />
+
+  <!-- Google Fonts: Cormorant Garamond (elegante) & Plus Jakarta Sans (limpa/legível) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Configuração de cores e tipografia personalizada -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF7F2',
+            sand: '#F1EAE1',
+            card: '#FFFFFF',
+            terracotta: '#B57363',
+            'terracotta-dark': '#9B5D4F',
+            espresso: '#2C2420',
+            muted: '#6E625C',
+            sage: '#5B7A67',
+            'sage-light': '#EDF3EF',
+            'wa-bg': '#EFEAE2',
+            'wa-out': '#D9FDD3',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 10px 30px -12px rgba(44, 36, 32, 0.08)',
+            card: '0 4px 20px -4px rgba(44, 36, 32, 0.06)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Pequenas transições suaves e scrollbar discreta */
+    .fade-in {
+      animation: fadeIn 0.35s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .chat-scroll::-webkit-scrollbar {
+      width: 4px;
+    }
+    .chat-scroll::-webkit-scrollbar-thumb {
+      background: rgba(44, 36, 32, 0.15);
+      border-radius: 999px;
+    }
+    /* Padrão sutil de fundo de chat */
+    .wa-pattern {
+      background-color: #EFEAE2;
+      background-image: radial-gradient(rgba(44, 36, 32, 0.045) 1px, transparent 1px);
+      background-size: 16px 16px;
+    }
+  </style>
+</head>
+<body class="bg-cream text-espresso font-sans antialiased selection:bg-terracotta/20 selection:text-espresso">
+
+  <!-- Barra de topo discreta -->
+  <header class="sticky top-0 z-40 bg-cream/90 backdrop-blur-md border-b border-espresso/5">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between">
+      <a href="#" class="flex items-center shrink-0" aria-label="Clínica Feminae">
+        <img
+          src="assets/logo-transparente.png"
+          alt="Clínica Feminae"
+          class="h-8 sm:h-9 w-auto max-h-9 object-contain"
+        />
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-xs font-medium text-muted">
+        <a href="#cenario" class="hover:text-terracotta transition-colors">Antes vs. Depois</a>
+        <a href="#preview-site" class="hover:text-terracotta transition-colors">Novo Site</a>
+        <a href="#simulador-wa" class="hover:text-terracotta transition-colors">Agente WhatsApp</a>
+        <a href="#fases" class="hover:text-terracotta transition-colors">Implantação</a>
+      </nav>
+      <a href="#preview-site" class="text-xs font-semibold px-3.5 py-2 rounded-full bg-terracotta text-white hover:bg-terracotta-dark transition-colors">
+        Testar Preview
+      </a>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 pb-20">
+
+    <!-- 1. HERO / CAPA -->
+    <section class="pt-10 pb-12 sm:pt-16 sm:pb-16 text-center">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sand text-terracotta-dark text-xs font-semibold tracking-wide uppercase mb-6">
+        <span>Proposta Interna • Clínica Feminae</span>
+      </div>
+
+      <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-semibold leading-[1.1] text-espresso max-w-3xl mx-auto mb-5">
+        Novo Ecossistema Digital da Clínica Feminae
+      </h1>
+
+      <p class="text-base sm:text-lg text-muted max-w-2xl mx-auto leading-relaxed mb-8">
+        Como transformar o site e o WhatsApp em um fluxo organizado de <strong class="text-espresso font-semibold">acolhimento, triagem e agendamento</strong> — sem sobrecarga na recepção.
+      </p>
+
+      <!-- Pílulas de resumo -->
+      <div class="flex flex-wrap justify-center gap-2.5 mb-9">
+        <span class="px-3.5 py-1.5 rounded-full bg-card border border-espresso/8 text-xs font-medium text-espresso shadow-sm">
+          ✦ 3 Portas de Entrada
+        </span>
+        <span class="px-3.5 py-1.5 rounded-full bg-card border border-espresso/8 text-xs font-medium text-espresso shadow-sm">
+          ✦ Agente WhatsApp 24/7
+        </span>
+        <span class="px-3.5 py-1.5 rounded-full bg-card border border-espresso/8 text-xs font-medium text-espresso shadow-sm">
+          ✦ Supervisão Humana
+        </span>
+        <span class="px-3.5 py-1.5 rounded-full bg-sage-light border border-sage/20 text-xs font-medium text-sage">
+          ✓ Ética CFM &amp; LGPD
+        </span>
+      </div>
+
+      <!-- CTAs principais -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+        <a href="#preview-site" class="w-full sm:w-auto px-6 py-3.5 rounded-full bg-terracotta text-white text-sm font-semibold shadow-soft hover:bg-terracotta-dark transition-all">
+          Explorar o mockup interativo ↓
+        </a>
+        <a href="#simulador-wa" class="w-full sm:w-auto px-6 py-3.5 rounded-full bg-card border border-espresso/12 text-espresso text-sm font-semibold hover:bg-sand/60 transition-all">
+          Simular Agente de WhatsApp
+        </a>
+      </div>
+
+      <p class="text-xs text-muted mt-6">
+        Preparado para revisão da equipe: Dra. Lilian Noronha, Dr. Mohamed Abbas, Dra. Laura, Dra. Dariane, Dra. Paula e equipe de recepção.
+      </p>
+    </section>
+
+    <!-- 2. O CENÁRIO ATUAL (ANTES VS. DEPOIS) -->
+    <section id="cenario" class="py-10 sm:py-14 border-t border-espresso/8">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <span class="text-xs font-semibold uppercase tracking-widest text-terracotta">Diagnóstico</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold mt-1 mb-3">Antes vs. Depois</h2>
+        <p class="text-sm sm:text-base text-muted">
+          Toque no botão abaixo para comparar a rotina atual com o novo fluxo integrado.
+        </p>
+
+        <!-- Toggle interativo -->
+        <div class="inline-flex p-1 mt-5 rounded-full bg-sand border border-espresso/5">
+          <button type="button" id="btn-antes" onclick="setComparison('antes')" class="px-5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all bg-card text-espresso shadow-sm">
+            Hoje (Manual)
+          </button>
+          <button type="button" id="btn-depois" onclick="setComparison('depois')" class="px-5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all text-muted hover:text-espresso">
+            Com a Nova Estrutura
+          </button>
+        </div>
+      </div>
+
+      <!-- Cards lado a lado (destaca o selecionado no mobile e desktop) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <!-- Card: Hoje -->
+        <div id="card-antes" class="bg-card rounded-3xl p-6 sm:p-8 border-2 border-espresso/15 shadow-card transition-all duration-300">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-sand text-xs font-semibold text-muted">Cenário Atual</span>
+            <span class="text-lg">⏳</span>
+          </div>
+          <h3 class="font-serif text-2xl font-semibold mb-4">Site Panfleto + Recepção Manual</h3>
+          <ul class="space-y-3 text-sm text-muted">
+            <li class="flex items-start gap-2.5">
+              <span class="text-terracotta mt-0.5">•</span>
+              <span>O site informa que a clínica existe, mas não conduz cada paciente por uma jornada específica.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-terracotta mt-0.5">•</span>
+              <span>Boa parte do dia da recepção é gasta respondendo as mesmas dúvidas (endereço, horário, convênio, preparo).</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-terracotta mt-0.5">•</span>
+              <span>Contatos antigos ficam sem aviso claro após a troca do número de WhatsApp.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-terracotta mt-0.5">•</span>
+              <span>A paciente precisa repetir o que procura toda vez que é transferida.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Card: Depois -->
+        <div id="card-depois" class="bg-card rounded-3xl p-6 sm:p-8 border border-sage/20 shadow-card opacity-70 transition-all duration-300">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-sage-light text-xs font-semibold text-sage">Proposta Nova</span>
+            <span class="text-lg">✨</span>
+          </div>
+          <h3 class="font-serif text-2xl font-semibold mb-4">Site por Jornada + Agente de Triagem</h3>
+          <ul class="space-y-3 text-sm text-espresso/85">
+            <li class="flex items-start gap-2.5">
+              <span class="text-sage font-bold mt-0.5">✓</span>
+              <span><strong>3 portas de entrada dedicadas</strong> (Ginecologia, Obstetrícia e Pós-Menopausa) falando a língua da paciente.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-sage font-bold mt-0.5">✓</span>
+              <span><strong>Atendimento inicial 24/7</strong> no WhatsApp para dúvidas operacionais, liberando a Recepção para casos humanos.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-sage font-bold mt-0.5">✓</span>
+              <span><strong>Fila organizada de resgate</strong> para avisar com segurança quem não recebeu o número novo.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-sage font-bold mt-0.5">✓</span>
+              <span><strong>Resumo pronto no handoff:</strong> nome, origem e dúvida já chegam mastigados para a recepção.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PREVIEW INTERATIVO: AS 3 PORTAS DE ENTRADA DO SITE -->
+    <section id="preview-site" class="py-10 sm:py-14 border-t border-espresso/8">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <span class="text-xs font-semibold uppercase tracking-widest text-terracotta">Preview Interativo</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold mt-1 mb-3">As 3 Portas de Entrada do Site</h2>
+        <p class="text-sm sm:text-base text-muted">
+          Clique nas abas para navegar em um mockup real de cada página dedicada.
+        </p>
+      </div>
+
+      <!-- Seletor de Abas -->
+      <div class="flex flex-wrap justify-center gap-2 mb-6" role="tablist">
+        <button type="button" onclick="switchSiteTab('gineco')" id="tab-gineco" class="tab-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-espresso text-white shadow-sm">
+          Ginecologia
+        </button>
+        <button type="button" onclick="switchSiteTab('obstet')" id="tab-obstet" class="tab-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-card text-muted border border-espresso/10 hover:text-espresso">
+          Obstetrícia &amp; Pré-Natal
+        </button>
+        <button type="button" onclick="switchSiteTab('meno')" id="tab-meno" class="tab-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-card text-muted border border-espresso/10 hover:text-espresso">
+          Climatério &amp; Pós-Menopausa
+        </button>
+      </div>
+
+      <!-- Moldura de Browser/Mobile Mockup -->
+      <div class="max-w-3xl mx-auto bg-card rounded-3xl border border-espresso/10 shadow-soft overflow-hidden">
+        <!-- Barra superior simulando navegador -->
+        <div class="bg-sand/80 px-4 py-3 flex items-center gap-3 border-b border-espresso/8">
+          <div class="flex items-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-terracotta/50"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-amber-400/50"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-sage/50"></span>
+          </div>
+          <div class="flex-1 bg-white/90 rounded-full px-3.5 py-1 text-[11px] sm:text-xs text-muted font-medium truncate border border-espresso/5">
+            feminaeclinica.com.br<span id="mockup-url" class="text-espresso font-semibold">/ginecologia</span>
+          </div>
+        </div>
+
+        <!-- Conteúdo dinâmico da página -->
+        <div id="site-mockup-content" class="p-6 sm:p-8 fade-in">
+          <!-- Preenchido via JS -->
+        </div>
+      </div>
+
+      <!-- Nota explicativa do WhatsApp inteligente -->
+      <div class="max-w-3xl mx-auto mt-4 bg-sage-light border border-sage/20 rounded-2xl p-4 flex items-start gap-3">
+        <span class="text-sage text-lg leading-none mt-0.5">💡</span>
+        <p class="text-xs sm:text-sm text-espresso/85 leading-relaxed">
+          <strong>Detalhe inteligente:</strong> cada botão acima abre o novo WhatsApp da clínica
+          <span class="font-semibold text-sage">(11) 92615-1494</span> com uma <strong>mensagem pré-preenchida diferente</strong>.
+          Assim, a Recepção e o futuro agente já sabem exatamente de qual página e intenção a paciente veio — sem precisar perguntar de novo.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. SIMULADOR INTERATIVO: AGENTE DE WHATSAPP -->
+    <section id="simulador-wa" class="py-10 sm:py-14 border-t border-espresso/8">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <span class="text-xs font-semibold uppercase tracking-widest text-sage">Ao Vivo no Mockup</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold mt-1 mb-3">Agente de WhatsApp na Prática</h2>
+        <p class="text-sm sm:text-base text-muted">
+          Escolha um dos 3 cenários abaixo para testar como o agente acolhe, responde e passa o bastão para a Recepção.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <!-- Coluna de Botões de Cenário -->
+        <div class="lg:col-span-5 space-y-3">
+          <button type="button" onclick="runScenario(1)" id="sc-btn-1" class="sc-btn w-full text-left p-4 rounded-2xl bg-card border-2 border-sage shadow-card transition-all">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-xs font-bold uppercase tracking-wider text-sage">Cenário 1</span>
+              <span class="text-[11px] px-2 py-0.5 rounded-full bg-sage-light text-sage font-medium">Resposta imediata</span>
+            </div>
+            <h3 class="font-semibold text-sm sm:text-base text-espresso">Dúvida básica (Horário, Endereço &amp; Convênio)</h3>
+            <p class="text-xs text-muted mt-1">Atendimento instantâneo 24/7 com dados de Vianelo, Jundiaí.</p>
+          </button>
+
+          <button type="button" onclick="runScenario(2)" id="sc-btn-2" class="sc-btn w-full text-left p-4 rounded-2xl bg-card border border-espresso/10 hover:border-terracotta/50 transition-all">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-xs font-bold uppercase tracking-wider text-terracotta">Cenário 2</span>
+              <span class="text-[11px] px-2 py-0.5 rounded-full bg-sand text-espresso font-medium">Fila segura</span>
+            </div>
+            <h3 class="font-semibold text-sm sm:text-base text-espresso">Resgate pós-troca do número</h3>
+            <p class="text-xs text-muted mt-1">Identifica quem ainda não foi avisado e prepara envio gradual com revisão humana.</p>
+          </button>
+
+          <button type="button" onclick="runScenario(3)" id="sc-btn-3" class="sc-btn w-full text-left p-4 rounded-2xl bg-card border border-espresso/10 hover:border-terracotta/50 transition-all">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-xs font-bold uppercase tracking-wider text-terracotta-dark">Cenário 3</span>
+              <span class="text-[11px] px-2 py-0.5 rounded-full bg-terracotta/15 text-terracotta-dark font-medium">Handoff para a Recepção</span>
+            </div>
+            <h3 class="font-semibold text-sm sm:text-base text-espresso">Caso clínico / Urgência</h3>
+            <p class="text-xs text-muted mt-1">Pausa a automação na hora e entrega um resumo organizado para a recepção.</p>
+          </button>
+        </div>
+
+        <!-- Coluna do Chat WhatsApp Simulado -->
+        <div class="lg:col-span-7">
+          <div class="bg-card rounded-3xl overflow-hidden border border-espresso/10 shadow-soft">
+            <!-- Header estilo WhatsApp -->
+            <div class="bg-[#075E54] text-white px-4 py-3 flex items-center gap-3">
+              <div class="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center font-serif font-bold text-lg">F</div>
+              <div class="flex-1 min-w-0">
+                <div class="text-sm font-semibold leading-tight truncate">Clínica Feminae • Recepção</div>
+                <div id="wa-status" class="text-[11px] text-white/80 truncate">Agente de Triagem • (11) 92615-1494</div>
+              </div>
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-300 shrink-0"></span>
+            </div>
+
+            <!-- Área de mensagens -->
+            <div id="wa-chat-body" class="wa-pattern p-4 sm:p-5 h-[360px] overflow-y-auto chat-scroll space-y-3">
+              <!-- Preenchido via JS -->
+            </div>
+
+            <!-- Rodapé simulado -->
+            <div class="bg-[#F0F2F5] px-4 py-2.5 flex items-center justify-between text-[11px] text-muted">
+              <span id="wa-footer-note">Simulação interativa — clique em um cenário ao lado.</span>
+              <span class="font-semibold text-sage">✓ Ética CFM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. O QUE MUDA PARA CADA PESSOA -->
+    <section class="py-10 sm:py-14 border-t border-espresso/8">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <span class="text-xs font-semibold uppercase tracking-widest text-terracotta">Impacto Real</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold mt-1">O que muda para cada pessoa</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="bg-card rounded-3xl p-6 border border-espresso/8 shadow-card">
+          <div class="w-10 h-10 rounded-2xl bg-sage-light text-sage flex items-center justify-center text-lg mb-4">🤍</div>
+          <h3 class="font-serif text-2xl font-semibold mb-2">Para as Pacientes</h3>
+          <p class="text-sm text-muted leading-relaxed">
+            Resposta rápida, orientação clara antes mesmo da consulta e zero sensação de falar com robô travado — com encaminhamento humano na hora certa.
+          </p>
+        </div>
+
+        <div class="bg-card rounded-3xl p-6 border border-espresso/8 shadow-card">
+          <div class="w-10 h-10 rounded-2xl bg-sand text-terracotta-dark flex items-center justify-center text-lg mb-4">🎧</div>
+          <h3 class="font-serif text-2xl font-semibold mb-2">Para a Recepção</h3>
+          <p class="text-sm text-muted leading-relaxed">
+            Menos trabalho repetitivo e mais tempo para acolhimento presencial, encaixes e casos que exigem jogo de cintura — já recebendo o resumo pronto.
+          </p>
+        </div>
+
+        <div class="bg-card rounded-3xl p-6 border border-espresso/8 shadow-card">
+          <div class="w-10 h-10 rounded-2xl bg-terracotta/15 text-terracotta flex items-center justify-center text-lg mb-4">🩺</div>
+          <h3 class="font-serif text-2xl font-semibold mb-2">Para os Médicos</h3>
+          <p class="text-sm text-muted leading-relaxed">
+            Agenda mais organizada para Dra. Lilian, Dr. Mohamed, Dra. Laura, Dra. Dariane e Dra. Paula, com pacientes mais bem orientadas e presença digital consistente.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PLANO DE IMPLANTAÇÃO EM FASES (ACCORDION INTERATIVO) -->
+    <section id="fases" class="py-10 sm:py-14 border-t border-espresso/8">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <span class="text-xs font-semibold uppercase tracking-widest text-terracotta">Sem parar a operação</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold mt-1 mb-3">Plano de Implantação em Fases</h2>
+        <p class="text-sm sm:text-base text-muted">Toque em cada fase para ver o que entra em cada etapa.</p>
+      </div>
+
+      <div class="max-w-3xl mx-auto space-y-3">
+        <!-- Fase 1 -->
+        <div class="bg-card rounded-2xl border border-espresso/10 overflow-hidden shadow-sm">
+          <button type="button" onclick="toggleAccordion(1)" class="w-full px-5 py-4 flex items-center justify-between text-left">
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-8 rounded-full bg-terracotta text-white text-xs font-bold flex items-center justify-center shrink-0">1</span>
+              <span class="font-semibold text-sm sm:text-base text-espresso">Novo site + 3 páginas com links inteligentes</span>
+            </div>
+            <span id="acc-icon-1" class="text-muted text-xl leading-none transition-transform">−</span>
+          </button>
+          <div id="acc-body-1" class="px-5 pb-5 pt-0 text-sm text-muted leading-relaxed border-t border-espresso/5">
+            Publicação das jornadas de <strong class="text-espresso">Ginecologia, Obstetrícia e Pós-Menopausa</strong> com corpo clínico (CRM/RQE), FAQ e botões de WhatsApp pré-preenchidos por especialidade.
+          </div>
+        </div>
+
+        <!-- Fase 2 -->
+        <div class="bg-card rounded-2xl border border-espresso/10 overflow-hidden shadow-sm">
+          <button type="button" onclick="toggleAccordion(2)" class="w-full px-5 py-4 flex items-center justify-between text-left">
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-8 rounded-full bg-sand text-espresso text-xs font-bold flex items-center justify-center shrink-0">2</span>
+              <span class="font-semibold text-sm sm:text-base text-espresso">Agente de WhatsApp (fila do número novo + FAQ + handoff)</span>
+            </div>
+            <span id="acc-icon-2" class="text-muted text-xl leading-none transition-transform">+</span>
+          </button>
+          <div id="acc-body-2" class="hidden px-5 pb-5 pt-0 text-sm text-muted leading-relaxed border-t border-espresso/5">
+            Levantamento de quem ainda não recebeu o aviso do número novo, ativação do atendimento inicial 24/7 para dúvidas operacionais e validação das regras de encaminhamento imediato para a Recepção.
+          </div>
+        </div>
+
+        <!-- Fase 3 -->
+        <div class="bg-card rounded-2xl border border-espresso/10 overflow-hidden shadow-sm">
+          <button type="button" onclick="toggleAccordion(3)" class="w-full px-5 py-4 flex items-center justify-between text-left">
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-8 rounded-full bg-sand text-espresso text-xs font-bold flex items-center justify-center shrink-0">3</span>
+              <span class="font-semibold text-sm sm:text-base text-espresso">Integração com agendas dos médicos</span>
+            </div>
+            <span id="acc-icon-3" class="text-muted text-xl leading-none transition-transform">+</span>
+          </button>
+          <div id="acc-body-3" class="hidden px-5 pb-5 pt-0 text-sm text-muted leading-relaxed border-t border-espresso/5">
+            Conexão com a disponibilidade de cada profissional, respeitando regras de duração, retorno, primeira consulta e confirmação automática antes de efetivar o horário.
+          </div>
+        </div>
+
+        <!-- Fase 4 -->
+        <div class="bg-card rounded-2xl border border-espresso/10 overflow-hidden shadow-sm">
+          <button type="button" onclick="toggleAccordion(4)" class="w-full px-5 py-4 flex items-center justify-between text-left">
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-8 rounded-full bg-sand text-muted text-xs font-bold flex items-center justify-center shrink-0">4</span>
+              <span class="font-semibold text-sm sm:text-base text-espresso">Futura / opcional: Relatórios e conciliação financeira</span>
+            </div>
+            <span id="acc-icon-4" class="text-muted text-xl leading-none transition-transform">+</span>
+          </button>
+          <div id="acc-body-4" class="hidden px-5 pb-5 pt-0 text-sm text-muted leading-relaxed border-t border-espresso/5">
+            Organização de relatórios gerenciais e conciliação por forma de pagamento (PIX, cartão, convênio, espécie). O prontuário eletrônico (PEP) permanece como decisão separada, evitando risco e retrabalho desnecessário.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SEGURANÇA, ÉTICA & CFM -->
+    <section class="py-10 sm:py-14 border-t border-espresso/8">
+      <div class="bg-sage-light border border-sage/20 rounded-3xl p-6 sm:p-10">
+        <div class="max-w-2xl mb-6">
+          <span class="text-xs font-semibold uppercase tracking-widest text-sage">Tranquilidade para o Corpo Clínico</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold mt-1 text-espresso">Segurança, Ética &amp; CFM</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="bg-white/90 rounded-2xl p-4 border border-sage/15">
+            <div class="text-sage font-bold text-sm mb-1">✓ Não dá diagnóstico</div>
+            <p class="text-xs text-muted leading-relaxed">Escopo fechado em atendimento operacional, triagem e orientação informativa. Nunca prescreve.</p>
+          </div>
+          <div class="bg-white/90 rounded-2xl p-4 border border-sage/15">
+            <div class="text-sage font-bold text-sm mb-1">✓ Supervisão humana</div>
+            <p class="text-xs text-muted leading-relaxed">Qualquer dúvida clínica, sintoma de alerta ou urgência pausa o agente e vai direto para a recepção.</p>
+          </div>
+          <div class="bg-white/90 rounded-2xl p-4 border border-sage/15">
+            <div class="text-sage font-bold text-sm mb-1">✓ CFM &amp; LGPD</div>
+            <p class="text-xs text-muted leading-relaxed">Comunicação ética conforme publicidade médica, com cuidado no consentimento e nos dados das pacientes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. RODAPÉ / FECHAMENTO -->
+    <footer class="pt-10 pb-8 border-t border-espresso/10 text-center">
+      <div class="flex justify-center mb-6">
+        <img
+          src="assets/logo-transparente.png"
+          alt="Clínica Feminae"
+          class="h-9 sm:h-11 w-auto max-h-11 object-contain opacity-95"
+        />
+      </div>
+      <blockquote class="font-serif italic text-2xl sm:text-3xl text-espresso max-w-3xl mx-auto leading-snug mb-6">
+        “A ideia é fazer o site parar de ser vitrine parada e virar um filtro organizado que entrega a paciente certa, já orientada, na agenda do médico certo — e devolver tempo para a nossa equipe atender melhor.”
+      </blockquote>
+      <p class="text-xs font-semibold uppercase tracking-widest text-muted">
+        Apresentação preliminar — Clínica Feminae • Jundiaí, SP
+      </p>
+      <p class="text-[11px] text-muted/80 mt-1">
+        WhatsApp oficial: (11) 92615-1494
+      </p>
+    </footer>
+
+  </main>
+
+  <script>
+    // ==============================
+    // 1. Toggle Antes vs. Depois
+    // ==============================
+    function setComparison(mode) {
+      const btnAntes = document.getElementById('btn-antes');
+      const btnDepois = document.getElementById('btn-depois');
+      const cardAntes = document.getElementById('card-antes');
+      const cardDepois = document.getElementById('card-depois');
+
+      if (mode === 'antes') {
+        btnAntes.className = 'px-5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all bg-card text-espresso shadow-sm';
+        btnDepois.className = 'px-5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all text-muted hover:text-espresso';
+        cardAntes.className = 'bg-card rounded-3xl p-6 sm:p-8 border-2 border-espresso/15 shadow-card transition-all duration-300';
+        cardDepois.className = 'bg-card rounded-3xl p-6 sm:p-8 border border-sage/20 shadow-card opacity-65 transition-all duration-300';
+      } else {
+        btnDepois.className = 'px-5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all bg-sage text-white shadow-sm';
+        btnAntes.className = 'px-5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all text-muted hover:text-espresso';
+        cardDepois.className = 'bg-card rounded-3xl p-6 sm:p-8 border-2 border-sage shadow-soft transition-all duration-300';
+        cardAntes.className = 'bg-card rounded-3xl p-6 sm:p-8 border border-espresso/10 shadow-card opacity-60 transition-all duration-300';
+      }
+    }
+
+    // ==============================
+    // 2. Dados das 3 Portas de Entrada
+    // ==============================
+    const sitePages = {
+      gineco: {
+        url: '/ginecologia',
+        eyebrow: 'Ginecologia • Jundiaí',
+        headline: 'Ginecologia sem pressa, do check-up anual ao tratamento de sintomas que atrapalham sua rotina.',
+        sectionTitle: 'Quando procurar',
+        chips: ['Check-up e preventivo', 'Cólica intensa ou fluxo aumentado', 'Contracepção e DIU', 'Corrimentos ou desconforto', 'Cirurgia ginecológica'],
+        extraTitle: 'Como funciona o atendimento',
+        steps: [
+          '1. Escolha do horário e médica pela recepção',
+          '2. Consulta individualizada com exames quando indicados',
+          '3. Retorno e acompanhamento preventivo'
+        ],
+        leadMagnet: 'Checklist gratuito: o que levar na sua primeira consulta ginecológica',
+        waLabel: 'Agendar consulta de Ginecologia',
+        waMsg: 'Olá! Vim pela página de Ginecologia e gostaria de agendar uma consulta.'
+      },
+      obstet: {
+        url: '/obstetricia',
+        eyebrow: 'Obstetrícia & Pré-Natal • Jundiaí',
+        headline: 'Acompanhamento de pré-natal próximo e seguro em todas as fases da gestação.',
+        sectionTitle: 'Jornada da gestante',
+        chips: ['Planejamento pré-gestacional', '1º Trimestre: início e exames', '2º Trimestre: morfológico', '3º Trimestre: preparo pro parto', 'Pós-parto e amamentação'],
+        extraTitle: 'Modalidades atendidas',
+        steps: [
+          '• Pré-natal de risco habitual',
+          '• Gestação de alto risco',
+          '• Orientação para dúvidas entre consultas'
+        ],
+        leadMagnet: 'Guia gratuito das primeiras semanas: exames iniciais antes da 1ª consulta',
+        waLabel: 'Agendar primeira consulta de Pré-Natal',
+        waMsg: 'Olá! Estou gestante / planejando engravidar e gostaria de informações sobre o Pré-Natal.'
+      },
+      meno: {
+        url: '/pos-menopausa',
+        eyebrow: 'Climatério & Pós-Menopausa',
+        headline: 'Cuidado especializado para atravessar o climatério e a pós-menopausa com saúde, sono e disposição.',
+        sectionTitle: 'Sinais que merecem avaliação',
+        chips: ['Ondas de calor (fogachos)', 'Insônia e cansaço', 'Queda de libido e ressecamento', 'Alterações de humor e memória', 'Prevenção de osteoporose'],
+        extraTitle: 'Abordagem clínica individualizada',
+        steps: [
+          '• Avaliação completa de exames e histórico',
+          '• Reposição hormonal quando indicada e segura',
+          '• Alternativas não hormonais e estilo de vida'
+        ],
+        leadMagnet: 'Autoavaliação informativa: 8 sinais para conversar na sua consulta',
+        waLabel: 'Agendar avaliação de Pós-Menopausa',
+        waMsg: 'Olá! Vim pela página de Climatério e Pós-Menopausa e gostaria de agendar uma avaliação.'
+      }
+    };
+
+    function switchSiteTab(key) {
+      const data = sitePages[key];
+      const container = document.getElementById('site-mockup-content');
+      document.getElementById('mockup-url').textContent = data.url;
+
+      // Atualiza estilo das abas
+      ['gineco', 'obstet', 'meno'].forEach(k => {
+        const btn = document.getElementById('tab-' + k);
+        if (k === key) {
+          btn.className = 'tab-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-espresso text-white shadow-sm';
+        } else {
+          btn.className = 'tab-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-card text-muted border border-espresso/10 hover:text-espresso';
+        }
+      });
+
+      const encodedMsg = encodeURIComponent(data.waMsg);
+      const waHref = `https://wa.me/5511926151494?text=${encodedMsg}`;
+
+      container.classList.remove('fade-in');
+      void container.offsetWidth; // trigger reflow
+      container.classList.add('fade-in');
+
+      container.innerHTML = `
+        <div class="space-y-6">
+          <div>
+            <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-terracotta mb-2">${data.eyebrow}</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-espresso leading-snug mb-4">${data.headline}</h3>
+            <a href="${waHref}" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-sage text-white text-xs sm:text-sm font-semibold shadow-sm hover:opacity-95 transition-opacity">
+              <span>💬</span>
+              <span>${data.waLabel}</span>
+            </a>
+            <p class="text-[11px] text-muted mt-2 italic">Mensagem pré-preenchida: “${data.waMsg}”</p>
+          </div>
+
+          <div class="pt-4 border-t border-espresso/8">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-espresso mb-3">${data.sectionTitle}</h4>
+            <div class="flex flex-wrap gap-2">
+              ${data.chips.map(c => `<span class="px-3 py-1.5 rounded-full bg-sand/70 text-espresso text-xs font-medium">${c}</span>`).join('')}
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            <div class="bg-cream rounded-2xl p-4 border border-espresso/5">
+              <h4 class="text-xs font-bold uppercase tracking-wider text-espresso mb-2">${data.extraTitle}</h4>
+              <ul class="space-y-1.5 text-xs text-muted">
+                ${data.steps.map(s => `<li>${s}</li>`).join('')}
+              </ul>
+            </div>
+            <div class="bg-sand/40 rounded-2xl p-4 border border-terracotta/20 flex flex-col justify-between">
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wider text-terracotta">Porta de entrada gratuita</span>
+                <p class="text-xs font-medium text-espresso mt-1 leading-relaxed">${data.leadMagnet}</p>
+              </div>
+              <span class="text-[11px] font-semibold text-terracotta mt-3 inline-block">Receber no WhatsApp →</span>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // ==============================
+    // 3. Simulador do Agente de WhatsApp
+    // ==============================
+    const scenarios = {
+      1: {
+        status: 'Agente de Triagem • Online 24/7',
+        footer: 'Cenário 1: Dúvida operacional respondida em segundos.',
+        messages: [
+          { from: 'user', text: 'Oi! Vim pela página de Ginecologia. Qual o endereço de vocês e o horário de atendimento?', time: '20:14' },
+          { from: 'bot', text: 'Olá! Seja muito bem-vinda à Clínica Feminae 😊\n\nEstamos no bairro Vianelo, em Jundiaí/SP.\nAtendemos de segunda a sexta em horário comercial, com consultas particulares e convênios selecionados.\n\nVocê já tem preferência por alguma médica ou período (manhã/tarde) para eu encaminhar à nossa recepção?', time: '20:14' },
+          { from: 'user', text: 'Prefiro no período da manhã!', time: '20:15' },
+          { from: 'bot', text: 'Perfeito! Anotei sua preferência (Ginecologia • manhã). Assim que nossa equipe abrir a agenda, a Recepção te confirma as opções disponíveis por aqui. 💚', time: '20:15' }
+        ]
+      },
+      2: {
+        status: 'Módulo de Resgate • Revisão Humana',
+        footer: 'Cenário 2: Fila segura antes de qualquer envio.',
+        messages: [
+          { from: 'system', text: '🔍 Cruzamento de base concluído: 42 contatos antigos ainda não receberam confirmação do número novo (11) 92615-1494.' },
+          { from: 'card', title: 'Fila de Aviso — Aguardando Aprovação', items: [
+            'Lote sugerido: 15 contatos/dia (envio gradual)',
+            'Filtro aplicado: exclui quem já respondeu no número novo',
+            'Revisão humana obrigatória antes do disparo'
+          ]},
+          { from: 'bot', text: 'Prévia da mensagem:\n“Olá! Aqui é da Clínica Feminae. Passando para avisar que atualizamos nosso WhatsApp para este número (11) 92615-1494. Salve nos seus contatos para continuar falando com a gente!”', time: '09:00' }
+        ]
+      },
+      3: {
+        status: '⏸ Automação pausada • Com a Recepção',
+        footer: 'Cenário 3: Handoff imediato para caso clínico/urgência.',
+        messages: [
+          { from: 'user', text: 'Estou grávida de 12 semanas e comecei a sentir uma dor forte e um pequeno sangramento agora. O que eu faço?', time: '14:32' },
+          { from: 'bot', text: 'Sinto muito por você estar passando por isso. Como se trata de um sintoma que precisa de avaliação clínica imediata, vou pausar o atendimento automático e chamar a nossa recepção agora mesmo.\n\nSe houver piora súbita, sangramento intenso ou tontura, procure imediatamente um pronto-socorro obstétrico.', time: '14:32' },
+          { from: 'handoff', title: 'Resumo para a Recepção', rows: [
+            ['Origem:', 'WhatsApp direto (Obstetrícia)'],
+            ['Intenção:', 'Relato de sintoma / Urgência'],
+            ['Motivo:', 'Gestante (12 sem) — dor forte e sangramento'],
+            ['Status:', 'Agente pausado • Aguardando ação humana']
+          ]}
+        ]
+      }
+    };
+
+    function runScenario(id) {
+      const sc = scenarios[id];
+      const chatBody = document.getElementById('wa-chat-body');
+      document.getElementById('wa-status').textContent = sc.status;
+      document.getElementById('wa-footer-note').textContent = sc.footer;
+
+      // Atualiza borda dos botões de cenário
+      [1, 2, 3].forEach(n => {
+        const b = document.getElementById('sc-btn-' + n);
+        if (n === id) {
+          b.className = 'sc-btn w-full text-left p-4 rounded-2xl bg-card border-2 border-sage shadow-card transition-all';
+        } else {
+          b.className = 'sc-btn w-full text-left p-4 rounded-2xl bg-card border border-espresso/10 hover:border-terracotta/50 transition-all';
+        }
+      });
+
+      chatBody.innerHTML = '';
+
+      sc.messages.forEach((m, idx) => {
+        setTimeout(() => {
+          const el = document.createElement('div');
+          el.className = 'fade-in';
+
+          if (m.from === 'user') {
+            el.innerHTML = `
+              <div class="flex justify-end">
+                <div class="max-w-[85%] bg-wa-out text-espresso rounded-2xl rounded-tr-sm px-3.5 py-2.5 shadow-sm text-xs sm:text-sm leading-relaxed whitespace-pre-line">
+                  ${m.text}
+                  <div class="text-[10px] text-espresso/50 text-right mt-1">${m.time} ✓✓</div>
+                </div>
+              </div>`;
+          } else if (m.from === 'bot') {
+            el.innerHTML = `
+              <div class="flex justify-start">
+                <div class="max-w-[88%] bg-white text-espresso rounded-2xl rounded-tl-sm px-3.5 py-2.5 shadow-sm text-xs sm:text-sm leading-relaxed whitespace-pre-line">
+                  <div class="text-[10px] font-bold text-sage mb-0.5">Agente Feminae</div>
+                  ${m.text}
+                  <div class="text-[10px] text-espresso/40 text-right mt-1">${m.time}</div>
+                </div>
+              </div>`;
+          } else if (m.from === 'system') {
+            el.innerHTML = `
+              <div class="flex justify-center">
+                <div class="bg-[#FFF8E1] text-espresso/85 text-[11px] font-medium px-3.5 py-2 rounded-xl border border-amber-200/80 text-center max-w-[92%]">
+                  ${m.text}
+                </div>
+              </div>`;
+          } else if (m.from === 'card') {
+            el.innerHTML = `
+              <div class="bg-white rounded-2xl p-3.5 shadow-sm border border-sage/25 max-w-[92%] mx-auto">
+                <div class="text-xs font-bold text-sage mb-2">📋 ${m.title}</div>
+                <ul class="space-y-1 text-xs text-espresso/80">
+                  ${m.items.map(i => `<li>• ${i}</li>`).join('')}
+                </ul>
+              </div>`;
+          } else if (m.from === 'handoff') {
+            el.innerHTML = `
+              <div class="bg-white rounded-2xl p-3.5 shadow-sm border-l-4 border-terracotta max-w-[95%] mx-auto">
+                <div class="text-xs font-bold text-terracotta-dark mb-2">🚨 ${m.title}</div>
+                <div class="space-y-1 text-xs">
+                  ${m.rows.map(([k, v]) => `<div class="flex gap-1.5"><span class="font-semibold text-espresso shrink-0">${k}</span><span class="text-muted">${v}</span></div>`).join('')}
+                </div>
+              </div>`;
+          }
+
+          chatBody.appendChild(el);
+          chatBody.scrollTop = chatBody.scrollHeight;
+        }, idx * 240);
+      });
+    }
+
+    // ==============================
+    // 4. Accordion do Plano em Fases
+    // ==============================
+    function toggleAccordion(num) {
+      const body = document.getElementById('acc-body-' + num);
+      const icon = document.getElementById('acc-icon-' + num);
+      const isHidden = body.classList.contains('hidden');
+
+      if (isHidden) {
+        body.classList.remove('hidden');
+        icon.textContent = '−';
+      } else {
+        body.classList.add('hidden');
+        icon.textContent = '+';
+      }
+    }
+
+    // Inicialização ao carregar
+    window.addEventListener('DOMContentLoaded', () => {
+      switchSiteTab('gineco');
+      runScenario(1);
+    });
+  </script>
+</body>
+</html>
